@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Қаныш Сәтбаев — қазақтың тұңғыш академигі, көрнекті геолог-ғалым туралы презентация">
+    <title>Қаныш Сәтбаев — Презентация</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="presentation.css">
+</head>
+
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- Slide Counter -->
+    <div class="slide-counter" id="slideCounter">1 / 11</div>
+
+    <!-- Navigation Arrows -->
+    <button class="nav-arrow nav-prev" id="prevBtn" aria-label="Алдыңғы слайд">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+    </button>
+    <button class="nav-arrow nav-next" id="nextBtn" aria-label="Келесі слайд">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+    </button>
+
+    <!-- Slides Container -->
+    <div class="slides-container" id="slidesContainer">
+
+        <!-- Slide 1: Title -->
+        <section class="slide slide-title active" data-slide="1">
+            <div class="slide-bg-overlay"></div>
+            <div class="particles" id="particles1"></div>
+            <div class="slide-content">
+                <div class="title-badge">ПРЕЗЕНТАЦИЯ</div>
+                <h1 class="main-title">
+                    <span class="title-line">Қаныш</span>
+                    <span class="title-line accent">Сәтбаев</span>
+                </h1>
+                <p class="subtitle">Қазақтың тұңғыш академигі, көрнекті геолог-ғалым,<br>Қазақ КСР Ғылым академиясының
+                    негізін қалаушы</p>
+                <div class="title-years">1899 — 1964</div>
+                <div class="scroll-hint">
+                    <span>Бастау үшін → басыңыз</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Biography Overview -->
+        <section class="slide slide-bio" data-slide="2">
+            <div class="slide-bg-overlay"></div>
+            <div class="slide-content two-column">
+                <div class="col-image">
+                    <div class="image-frame">
+                        <img src="images/satbayev_portrait.png" alt="Қаныш Сәтбаев портреті">
+                    </div>
+                </div>
+                <div class="col-text">
+                    <div class="slide-tag">ӨМІРБАЯНЫ</div>
+                    <h2>Қаныш Имантайұлы Сәтбаев</h2>
+                    <div class="bio-facts">
+                        <div class="fact-item">
+                            <div class="fact-icon">📅</div>
+                            <div class="fact-text">
+                                <strong>Туған күні:</strong> 1899 жыл, 12 сәуір
+                            </div>
+                        </div>
+                        <div class="fact-item">
+                            <div class="fact-icon">📍</div>
+                            <div class="fact-text">
+                                <strong>Туған жері:</strong> Павлодар облысы, Баянауыл ауданы
+                            </div>
+                        </div>
+                        <div class="fact-item">
+                            <div class="fact-icon">🔬</div>
+                            <div class="fact-text">
+                                <strong>Мамандығы:</strong> Геолог-ғалым, академик
+                            </div>
+                        </div>
+                        <div class="fact-item">
+                            <div class="fact-icon">🏛️</div>
+                            <div class="fact-text">
+                                <strong>Атағы:</strong> ҚазКСР ҒА тұңғыш президенті
+                            </div>
+                        </div>
+                    </div>
+                    <p class="bio-desc">Шын аты — Ғабдул-Ғани. Қазақтан шыққан тұңғыш геолог, КСРО Ғылым академиясының
+                        тұңғыш қазақ академигі.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Childhood & Bayanaul -->
+        <section class="slide slide-childhood" data-slide="3">
+            <div class="slide-bg-image" style="background-image: url('images/bayanaul_nature.png')"></div>
+            <div class="slide-bg-overlay dark-overlay"></div>
+            <div class="slide-content centered-text">
+                <div class="slide-tag light">БАЛАЛЫҚ ШАҒЫ</div>
+                <h2 class="light-heading">Баянауылдағы балалық</h2>
+                <div class="text-card glass-card">
+                    <p>Қаныш Сәтбаев 1899 жылы 12 сәуірде Павлодар облысының Баянауыл ауданында дүниеге келді.
+                        Табиғаттың аясында өскен бала кішкентай кезінен білімге деген құштарлығымен ерекшеленді.</p>
+                    <p>1909-1911 жылдары туған ауылындағы орыс-қазақ мектебінде оқыды. Осы кезден бастап ғылымға деген
+                        қызығушылығы оянды.</p>
+                </div>
+                <div class="timeline-mini">
+                    <div class="timeline-dot">
+                        <span class="year">1899</span>
+                        <span class="event">Дүниеге келді</span>
+                    </div>
+                    <div class="timeline-line"></div>
+                    <div class="timeline-dot">
+                        <span class="year">1909</span>
+                        <span class="event">Мектепке барды</span>
+                    </div>
+                    <div class="timeline-line"></div>
+                    <div class="timeline-dot">
+                        <span class="year">1911</span>
+                        <span class="event">Мектепті бітірді</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Education -->
+        <section class="slide slide-education" data-slide="4">
+            <div class="slide-bg-overlay"></div>
+            <div class="slide-content">
+                <div class="slide-tag">БІЛІМІ</div>
+                <h2>Білім жолы</h2>
+                <div class="education-timeline">
+                    <div class="edu-item" data-aos="fade-up">
+                        <div class="edu-year">1911-1918</div>
+                        <div class="edu-card">
+                            <h3>Семей оқытушылар семинариясы</h3>
+                            <p>Семей қаласындағы оқытушылар семинариясында білім алды. 1918 жылы оны тамамдап шықты.</p>
+                        </div>
+                    </div>
+                    <div class="edu-item" data-aos="fade-up">
+                        <div class="edu-year">1918-1920</div>
+                        <div class="edu-card">
+                            <h3>Мұғалімдік қызмет</h3>
+                            <p>Семейде және өз ауылында мұғалім болып қызмет етті. 1920-1921 жылдары Баянауыл ауданында
+                                халық соты болды.</p>
+                        </div>
+                    </div>
+                    <div class="edu-item" data-aos="fade-up">
+                        <div class="edu-year">1921-1926</div>
+                        <div class="edu-card">
+                            <h3>Томск технологиялық институты</h3>
+                            <p>Кен факультетінің геологиялық барлау бөлімінде оқыды. Туберкулезбен ауырғанына
+                                қарамастан, профессор Михаил Усовтың көмегімен оқуын жалғастырды.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Zhezkazgan Discovery -->
+        <section class="slide slide-zhezkazgan" data-slide="5">
+            <div class="slide-bg-image" style="background-image: url('images/zhezkazgan_mine.png')"></div>
+            <div class="slide-bg-overlay dark-overlay"></div>
+            <div class="slide-content centered-text">
+                <div class="slide-tag light">ЖЕЗҚАЗҒАН</div>
+                <h2 class="light-heading">Жезқазған мыс кен орны</h2>
+                <div class="discovery-stats">
+                    <div class="stat-card glass-card">
+                        <div class="stat-number">1928</div>
+                        <div class="stat-label">Зерттеу басталды</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number">№1</div>
+                        <div class="stat-label">Әлемдегі ірі мыс кен орны</div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Ұлтқа пайдасы</div>
+                    </div>
+                </div>
+                <div class="text-card glass-card">
+                    <p>Қаныш Сәтбаев Жезқазғанның орасан зор мыс қорын ашты. Бұл ашылу Қазақстанның кен өнеркәсібінің
+                        дамуына зор үлес қосты. Ол Жезқазған кенішінің бай қорын дәлелдеп, оны кеңестік үкіметке
+                        мойындатты.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Scientific Work -->
+        <section class="slide slide-science" data-slide="6">
+            <div class="slide-bg-overlay"></div>
+            <div class="slide-content two-column">
+                <div class="col-text">
+                    <div class="slide-tag">ҒЫЛЫМИ ҚЫЗМЕТІ</div>
+                    <h2>Геологиялық зерттеулер</h2>
+                    <p class="section-desc">Қаныш Сәтбаев Қазақстанның кен байлықтарын зерттеуге зор үлес қосты. Ол
+                        бірнеше аймақтың геологиялық картасын жасады.</p>
+                    <div class="research-areas">
+                        <div class="area-chip">
+                            <span class="chip-icon">🏔️</span> Сарыарқа
+                        </div>
+                        <div class="area-chip">
+                            <span class="chip-icon">⛰️</span> Кенді Алтай
+                        </div>
+                        <div class="area-chip">
+                            <span class="chip-icon">🪨</span> Қарағанды
+                        </div>
+                        <div class="area-chip">
+                            <span class="chip-icon">🗻</span> Қаратау
+                        </div>
+                    </div>
+                    <p class="section-desc">1942 жылы геология-минералогия ғылымдарының докторы ғылыми дәрежесін алды.
+                    </p>
+                </div>
+                <div class="col-image">
+                    <div class="image-frame">
+                        <img src="images/geology_map.png" alt="Геологиялық карта">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Academy of Sciences -->
+        <section class="slide slide-academy" data-slide="7">
+            <div class="slide-bg-image" style="background-image: url('images/academy_building.png')"></div>
+            <div class="slide-bg-overlay dark-overlay"></div>
+            <div class="slide-content centered-text">
+                <div class="slide-tag light">ҒЫЛЫМ АКАДЕМИЯСЫ</div>
+                <h2 class="light-heading">Қазақ КСР Ғылым Академиясы</h2>
+                <div class="text-card glass-card">
+                    <p>Қаныш Сәтбаев — Қазақ КСР Ғылым Академиясын ұйымдастырушы және оның <strong>тұңғыш
+                            президенті</strong>. Ол Қазақстанда ғылыми институттардың дамуына зор үлес қосты.</p>
+                </div>
+                <div class="academy-highlights">
+                    <div class="highlight-card glass-card">
+                        <div class="highlight-icon">🏛️</div>
+                        <h3>Негізін қалады</h3>
+                        <p>Академияны ұйымдастырып, оның бірінші президенті болды</p>
+                    </div>
+                    <div class="highlight-card glass-card">
+                        <div class="highlight-icon">🔬</div>
+                        <h3>Ғылымды дамытты</h3>
+                        <p>Жаңа зерттеу институттарын ашып, ғалымдарды тәрбиеледі</p>
+                    </div>
+                    <div class="highlight-card glass-card">
+                        <div class="highlight-icon">📚</div>
+                        <h3>Білімді кеңейтті</h3>
+                        <p>Геология ғылымына жаңа кезең ашып, саланы дамытты</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Algebra Textbook -->
+        <section class="slide slide-textbook" data-slide="8">
+            <div class="slide-bg-overlay"></div>
+            <div class="slide-content centered-text">
+                <div class="slide-tag">ОҚУЛЫҚ</div>
+                <h2>«Алгебра» оқулығы</h2>
+                <div class="textbook-showcase">
+                    <div class="textbook-info">
+                        <div class="big-year">1924</div>
+                        <p class="textbook-desc">Қаныш Сәтбаев бар-жоғы <strong>25 жасында</strong> қазақ орта
+                            мектептеріне арналған «Алгебра» оқулығын жазды. Оқулық араб графикасында дайындалды.</p>
+                        <div class="textbook-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Тілі:</span>
+                                <span class="detail-value">Қазақ тілі (араб графикасы)</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Мақсаты:</span>
+                                <span class="detail-value">Орта мектеп оқушылары</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Маңызы:</span>
+                                <span class="detail-value">Қазақ тіліндегі алғашқы математика оқулықтарының бірі</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Awards -->
+        <section class="slide slide-awards" data-slide="9">
+            <div class="slide-bg-overlay"></div>
+            <div class="slide-content">
+                <div class="slide-tag">МАРАПАТТАРЫ</div>
+                <h2>Марапаттар мен атақтар</h2>
+                <div class="awards-grid">
+                    <div class="award-card">
+                        <div class="award-icon">🏅</div>
+                        <h3>КСРО Мемлекеттік сыйлығы</h3>
+                        <p>Қазақстандағы Ленин сыйлығының алғашқы иегері</p>
+                    </div>
+                    <div class="award-card">
+                        <div class="award-icon">🎖️</div>
+                        <h3>Ленин ордені (4 рет)</h3>
+                        <p>Төрт рет Ленин орденімен марапатталды</p>
+                    </div>
+                    <div class="award-card">
+                        <div class="award-icon">⭐</div>
+                        <h3>Отан соғысы ордені</h3>
+                        <p>Ұлы Отан соғысы кезіндегі еңбегі үшін</p>
+                    </div>
+                    <div class="award-card">
+                        <div class="award-icon">🏆</div>
+                        <h3>Еңбек сіңірген қайраткер</h3>
+                        <p>«Қазақ КСР ғылымына еңбегі сіңген қайраткер» (1943)</p>
+                    </div>
+                    <div class="award-card">
+                        <div class="award-icon">🎓</div>
+                        <h3>Тұңғыш академик</h3>
+                        <p>КСРО ҒА-ның тұңғыш қазақ академигі</p>
+                    </div>
+                    <div class="award-card">
+                        <div class="award-icon">📜</div>
+                        <h3>Ғылым докторы</h3>
+                        <p>Геология-минералогия ғылымдарының докторы (1942)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Legacy -->
+        <section class="slide slide-legacy" data-slide="10">
+            <div class="slide-bg-overlay"></div>
+            <div class="slide-content">
+                <div class="slide-tag">МҰРАСЫ</div>
+                <h2>Мәңгілік мұра</h2>
+                <p class="section-desc center-text">Қаныш Сәтбаевтың есімі бүгінгі Қазақстанда мәңгіге жасайды:</p>
+                <div class="legacy-items">
+                    <div class="legacy-item">
+                        <div class="legacy-icon">🏫</div>
+                        <div class="legacy-text">
+                            <h3>Университеттер</h3>
+                            <p>Оның есімі ғылыми институттар мен университеттерге берілді</p>
+                        </div>
+                    </div>
+                    <div class="legacy-item">
+                        <div class="legacy-icon">🌆</div>
+                        <div class="legacy-text">
+                            <h3>Қалалар мен көшелер</h3>
+                            <p>Қалаларға, көшелерге Қаныш Сәтбаевтың есімі берілді</p>
+                        </div>
+                    </div>
+                    <div class="legacy-item">
+                        <div class="legacy-icon">🪐</div>
+                        <div class="legacy-text">
+                            <h3>Шағын ғаламшар</h3>
+                            <p>Шағын ғаламшарға оның есімі берілді</p>
+                        </div>
+                    </div>
+                    <div class="legacy-item">
+                        <div class="legacy-icon">🏔️</div>
+                        <div class="legacy-text">
+                            <h3>Тау шыңдары мен мұздықтар</h3>
+                            <p>Тау шыңдары мен мұздықтарға атауы берілді</p>
+                        </div>
+                    </div>
+                    <div class="legacy-item">
+                        <div class="legacy-icon">📅</div>
+                        <div class="legacy-text">
+                            <h3>Ғылым қызметкерлерінің күні</h3>
+                            <p>12 сәуір — Қазақстанда Ғылым қызметкерлерінің күні</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Conclusion -->
+        <section class="slide slide-conclusion" data-slide="11">
+            <div class="slide-bg-overlay"></div>
+            <div class="particles" id="particles11"></div>
+            <div class="slide-content centered-text">
+                <div class="conclusion-quote">
+                    <div class="quote-mark">"</div>
+                    <p class="quote-text">Ғылымның шыңына шыққан ұлы ғалым, өз халқының мақтанышы</p>
+                </div>
+                <h2 class="conclusion-name">Қаныш Сәтбаев</h2>
+                <p class="conclusion-years">1899 — 1964</p>
+                <div class="conclusion-line"></div>
+                <p class="conclusion-thanks">Назарларыңызға рахмет!</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Keyboard Shortcuts Tooltip -->
+    <div class="shortcuts-hint" id="shortcutsHint">
+        <span>← → арқылы навигация</span>
+    </div>
+
+    <script src="presentation.js"></script>
+</body>
+
+</html>
